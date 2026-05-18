@@ -17,9 +17,9 @@ let score = JSON.parse(localStorage.getItem('score')) || {
         }
 
         else if (
-          playerMove === 'Rock' && computerMove === 'Scissors' ||
-          playerMove === 'Paper' && computerMove === 'Rock' ||
-          playerMove === 'Scissors' && computerMove === 'Paper'
+          playerMove === 'rock' && computerMove === 'scissors' ||
+          playerMove === 'paper' && computerMove === 'rock' ||
+          playerMove === 'Scissors' && computerMove === 'paper'
         ) {
           result = 'You win.';
         }
@@ -58,11 +58,11 @@ let score = JSON.parse(localStorage.getItem('score')) || {
         let computerMove = '';
       
         if (randomNumber >= 0 && randomNumber < 1/3) {
-          computerMove = 'Rock';
+          computerMove = 'rock';
         } else if (randomNumber >= 1/3 && randomNumber < 2/3) {
-          computerMove = 'Paper';
+          computerMove = 'paper';
         } else if (randomNumber >= 2/3 && randomNumber < 1) {
-          computerMove = 'Scissors';
+          computerMove = 'scissors';
         }
 
         return computerMove;
