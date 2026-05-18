@@ -19,7 +19,7 @@ let score = JSON.parse(localStorage.getItem('score')) || {
         else if (
           playerMove === 'rock' && computerMove === 'scissors' ||
           playerMove === 'paper' && computerMove === 'rock' ||
-          playerMove === 'Scissors' && computerMove === 'paper'
+          playerMove === 'scissors' && computerMove === 'paper'
         ) {
           result = 'You win.';
         }
